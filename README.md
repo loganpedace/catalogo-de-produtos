@@ -50,7 +50,7 @@ cd catalogo-produtos
 npm run build
 ```
 
-## Observacao
+## OBS
 
 O projeto utiliza a API REST do CrudCrud para persistencia dos dados.
 O token da API expira a cada 24 horas. Para continuar usando, acesse
