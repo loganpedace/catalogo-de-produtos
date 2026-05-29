@@ -35,6 +35,7 @@ function ProdutoForm({ onAdicionar }) {
     function handleSubmit(e) {
         // Retorna o comportamento padrão do formulário
         e.preventDefault()
+        if (!form.nome.trim() || !form.preco.trim() || !form.descricao.trim()) return
         const dadosForm = { ...form, imagem: imagemRef.current }
         fetch('https://crudcrud.com/api/95a21554dced4dc2b9e5279ef1840c09/catalogo', {
             method: 'POST',

@@ -1,21 +1,24 @@
-# Catálogo de Produtos
+# Catalogo de Produtos
 
-Aplicação front-end desenvolvida com React para exibir e gerenciar um catálogo de produtos.
+Aplicacao front-end desenvolvida com React para exibir e gerenciar um catalogo de produtos.
 
 ## Tecnologias
+
 - React
 - Vite
 - SASS
 - CrudCrud (API REST)
 
 ## Funcionalidades
-- Listagem dinâmica de produtos
-- Cadastro de produtos com nome, preço, descrição e imagem
-- Remoção de produtos
-- Simulação de carregamento com useEffect
-- Integração com API REST (CrudCrud)
+
+- Listagem dinamica de produtos
+- Cadastro de produtos com nome, preco, descricao e imagem
+- Remocao de produtos
+- Simulacao de carregamento com useEffect
+- Integracao com API REST (CrudCrud)
 
 ## Estrutura
+
 ```
 src/
 ├── components/
@@ -33,8 +36,23 @@ src/
 ```
 
 ## Como rodar
-cmd
+
+```cmd
 cd catalogo-produtos
 npm install
 npm run dev
+```
 
+## Como buildar
+
+```cmd
+cd catalogo-produtos
+npm run build
+```
+
+## Observacao
+
+O projeto utiliza a API REST do CrudCrud para persistencia dos dados.
+O token da API expira a cada 24 horas. Para continuar usando, acesse
+https://crudcrud.com, copie o novo token e atualize a constante API
+nos arquivos Catalogo.jsx e ProdutoForm.jsx.

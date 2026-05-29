@@ -24,8 +24,12 @@ function Catalogo() {
         fetch(API)
             .then(response => response.json())
             .then(data => {
-                console.log(data)
                 setProdutos(data)
+            })
+            .catch(() => {
+                console.error('Erro ao carregar produtos')
+            })
+            .finally(() => {
                 setCarregando(false)
             })
     }, [])
